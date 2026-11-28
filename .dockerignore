@@ -1,0 +1,4 @@
+botenv/
+budget.db
+__pycache__/
+.git/
